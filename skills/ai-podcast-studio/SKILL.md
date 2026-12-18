@@ -1,14 +1,7 @@
 ---
 name: ai-podcast-studio
-description: "Plan podcast episode outlines, interview arcs, intro/outro scripts, show notes, and audiograms. Lập kịch bản tập podcast, câu hỏi phỏng vấn sâu, ghi chú tập và đoạn trích quảng bá."
-metadata:
-  title: "AI Podcast Studio"
-  group: "Global Bilingual"
-  target_users: "Podcasters, Media Teams / Người làm Podcast, Truyền thông"
-  menu_categories:
-    - "Video & Audio"
-    - "Writing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Podcast Studio: Plan podcast episode outlines, interview arcs, intro/outro scripts, show notes, and audiograms. Lập kịch bản tập podcast, câu hỏi phỏng vấn sâu, ghi chú tập và đoạn trích quảng bá.
 ---
 
 # AI Podcast Studio
