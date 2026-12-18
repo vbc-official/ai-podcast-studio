@@ -1,7 +1,7 @@
 ---
 name: ai-podcast-studio
 description: >-
-  Use when applying AI Podcast Studio: Plan podcast episode outlines, interview arcs, intro/outro scripts, show notes, and audiograms. Lập kịch bản tập podcast, câu hỏi phỏng vấn sâu, ghi chú tập và đoạn trích quảng bá.
+  Use when you need to plan podcast episode outlines, interview arcs, intro/outro scripts, show notes, and audiograms | Kích hoạt khi cần lập kịch bản tập podcast, câu hỏi phỏng vấn sâu, ghi chú tập và đoạn trích quảng bá.
 ---
 
 # AI Podcast Studio

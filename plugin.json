@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-podcast-studio",
   "homepage": "https://github.com/vbc-official",
-  "description": "Plan podcast episode outlines, interview arcs, intro/outro scripts, show notes, and audiograms. Lập kịch bản tập podcast, câu hỏi phỏng vấn sâu, ghi chú tập và đoạn trích quảng bá. Target: Podcasters, Media Teams / Người làm Podcast, Truyền thông.",
+  "description": "Plan podcast episode outlines, interview arcs, intro/outro scripts, show notes, and audiograms | Lập kịch bản tập podcast, câu hỏi phỏng vấn sâu, ghi chú tập và đoạn trích quảng bá",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "When planning a solo, co-hosted, or guest interview podcast episode from scratch or from a rough topic",
